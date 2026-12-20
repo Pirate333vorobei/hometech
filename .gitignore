@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+hometech.db
+backups/
+.venv/
+.idea/
+.vscode/
